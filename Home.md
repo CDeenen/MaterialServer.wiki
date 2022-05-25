@@ -51,6 +51,7 @@ If you want to make modifications, or you can't get the prebuild apps to work, y
 Instructions on how to do so can be found <a href="https://github.com/CDeenen/MaterialServer/wiki/Running-Building-From-the-Source">here</a>.
 
 # Configuration & Usage
+The Material Server UI has multiple sections. Each can be opened and closed by clicking on the title of the section, indicated by the arrow to the left of the title.<br>
 Instructions for configuring and using Material Server is split up across multiple pages, each covering their respective section within the app:
 <ul>
 <li><a href="https://github.com/CDeenen/MaterialServer/wiki/Status">Status</a></li>
