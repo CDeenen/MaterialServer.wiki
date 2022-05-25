@@ -48,7 +48,7 @@ The folling instructions are for Material Server v1.1.0 and up. Instructions for
 
 ### Running/Building From the Source
 If you want to make modifications, or you can't get the prebuild apps to work, you can try running or building the app from the source.<br>
-Instructions on how to do so can be found <a href="https://github.com/CDeenen/MaterialServer/wiki/Running-Building-From-the-Source">here</a>.
+Instructions on how to do so can be found <a href="https://github.com/CDeenen/MaterialServer/wiki/Running-and-Building-From-the-Source">here</a>.
 
 # Configuration & Usage
 The Material Server UI has multiple sections. Each can be opened and closed by clicking on the title of the section, indicated by the arrow to the left of the title.<br>
