@@ -12,11 +12,11 @@ At the top, you can find a status indicator for 'Material Plane' and the 'Materi
 If Material Server is connected to a Foundry client that has Material Plane running and configured to use Material Server, 'Material Plane Connected' will show a green tick mark.<br>
 If Material Server is connected to the sensor, 'Material Plane Sensor Connected' will show a green tick mark.<br>
 
-### Configuring Material Plane to use Material Server
+# Configuring Material Plane to use Material Server
 It is required to configure Material Plane to connect to Material Sensor instead of directly to the sensor. In the module settings, you have to tick 'Use Material Server', and you need to fill in the correct 'Material Server IP Address'.<br>
 If connecting to the sensor through WiFi, no further configuration is required. If connecting through USB, see below.
 
-### Connecting Through USB
+## Connecting Through USB
 You need to configure the sensor to enable communication through the USB port. There are 2 ways to do this:<br>
 <br>
 <b>Webserver</b><br>
@@ -35,7 +35,7 @@ You need to configure the sensor to enable communication through the USB port. T
 <ul><li>It should respond with 'Serial Output set to: Enabled', followed with a 'ping' message every half second</li></ul></li>
 </ol>
 
-<b>Configuring Material Server to use USB</b>
+### Configuring Material Server to use USB
 <ol>
 <li>Make sure you close the serial terminal session used above</li>
 <li>Select the correct COM port at 'USB COM Port'. 
