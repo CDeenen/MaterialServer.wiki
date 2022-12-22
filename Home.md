@@ -38,6 +38,9 @@ On MacOS you will probably get a message that it can't be opened because the dev
   <li>You might get another message to confirm that you want to open it: click 'Open'</li>
 </ul>
 
+#### Connection issues with some browsers
+Some browsers, such as Brave, have a built-in adblocker that may prevent Foundry from connecting to Material Server. If you run into connection issues, try disabling the adblocker (in brave: press the lion icon, and set the shields to 'down'), or use another browser like Chrome or Firefox.
+
 ### Running/Building From the Source
 If you want to make modifications, or you can't get the prebuild apps to work, you can try running or building the app from the source.<br>
 Instructions on how to do so can be found <a href="https://github.com/CDeenen/MaterialServer/wiki/Running-and-Building-From-the-Source">here</a>.
