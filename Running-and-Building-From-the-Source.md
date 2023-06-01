@@ -29,7 +29,7 @@ These instructions might be incomplete, depending on the specifics of your machi
 <ol>
 <li><a href="https://github.com/CDeenen/MaterialServer/archive/refs/tags/v1.1.0.zip">Download</a> and unarchive the source code</li>
 <li>Open a terminal window and navigate to the Material Server folder</li>
-<li>Run 'npm install' to install all the dependencies</li>
+<li>Run 'npm update' and then 'npm install' to update existing dependencies and install new dependencies</li>
 <li>Run 'npm start' to start the app</li>
 </ol>
 
